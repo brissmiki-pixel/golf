@@ -2200,16 +2200,18 @@
   } else {
     showSetupScreen();
   }
-    // 画面の余白（入力欄・ボタン以外）をタップしたときにキーボードを閉じる
-document.addEventListener('touchstart', function(e) {
-  const active = document.activeElement;
-  if (!active || active.tagName !== 'INPUT') return;
+    // 画面の余白をタップして指を離したときに確実にキーボードを閉じる
+    ['touchend', 'click'].forEach(function(evt) {
+      document.addEventListener(evt, function(e) {
+        const active = document.activeElement;
+        if (!active || active.tagName !== 'INPUT') return;
 
-  // タップした場所が「入力欄」や「ボタン」「ラベル」ならキーボードを閉じない
-  if (e.target.closest('input, button, label')) return;
+        // 別の入力欄やボタンをタップしたとき以外はキーボードを閉じる
+        if (e.target.closest('input, button, a')) return;
 
-  active.blur();
-}, { passive: true });
+        active.blur();
+      });
+    });
 </script>
 </body>
 </html>
