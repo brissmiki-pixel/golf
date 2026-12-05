@@ -2201,5 +2201,15 @@
     showSetupScreen();
   }
 </script>
+  // 画面の余白（入力欄・ボタン以外）をタップしたときにキーボードを閉じる
+document.addEventListener('touchstart', function(e) {
+  const active = document.activeElement;
+  if (!active || active.tagName !== 'INPUT') return;
+
+  // タップした場所が「入力欄」や「ボタン」「ラベル」ならキーボードを閉じない
+  if (e.target.closest('input, button, label')) return;
+
+  active.blur();
+}, { passive: true });
 </body>
 </html>
