@@ -838,32 +838,88 @@
     box-shadow: 0 20px 40px rgba(0,0,0,0.25);
   }
 
-  /* 楽天アフィリエイト広告専用枠 */
+  /* 楽天アフィリエイト広告専用枠（アプリ調和・レスポンシブ最適化） */
   .affiliate-box {
-    background: #ffffff;
-    border: 1px solid #e2e8f0;
-    border-radius: 14px;
-    padding: 10px;
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+    border: 1.5px solid #bbf7d0;
+    border-radius: 16px;
+    padding: 10px 12px 12px;
     text-align: center;
     overflow: hidden;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
   }
 
   .affiliate-box:empty {
     display: none;
   }
 
+  .affiliate-pr-label {
+    font-size: 10px;
+    font-weight: 700;
+    color: #166534;
+    background: var(--turf-light);
+    border: 1px solid #86efac;
+    display: inline-block;
+    padding: 2px 9px;
+    border-radius: 999px;
+    margin-bottom: 8px;
+    letter-spacing: 0.4px;
+  }
+
+  .affiliate-box > table {
+    width: 100% !important;
+    max-width: 100% !important;
+    border-collapse: collapse;
+  }
+
+  .affiliate-box td {
+    border-bottom: none !important;
+    padding: 4px !important;
+  }
+
+  .affiliate-box > table > tbody > tr > td > div {
+    width: 100% !important;
+    max-width: 100% !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 12px !important;
+    background: #ffffff !important;
+    padding: 8px !important;
+    margin: 0 !important;
+  }
+
+  .affiliate-box > table > tbody > tr > td > div > table {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .affiliate-box td[style*="width:248px"] {
+    width: auto !important;
+    display: table-cell !important;
+  }
+
   .affiliate-box img {
-    max-width: 100%;
-    height: auto;
+    max-width: 100% !important;
+    height: auto !important;
     border-radius: 8px;
   }
 
-  .affiliate-pr-label {
-    font-size: 10px;
-    color: #94a3b8;
-    margin-bottom: 4px;
-    letter-spacing: 0.5px;
+  .affiliate-box br + p {
+    display: none;
+  }
+
+  @media (max-width: 440px) {
+    .affiliate-box > table > tbody > tr > td > div > table > tbody > tr {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .affiliate-box td[style*="width:240px"],
+    .affiliate-box td[style*="width:248px"] {
+      width: 100% !important;
+      display: block !important;
+    }
   }
 
   .hidden {
@@ -1168,19 +1224,17 @@
      ========================================================================= -->
 <script type="text/template" id="rakuten-ad-setup-template">
   <!-- ▼ スタート画面の下に表示したい楽天アフィリエイトタグをこの下に貼り付けてください ▼ -->
-
+  <table border="0" cellpadding="0" cellspacing="0"><tr><td><div style="border:1px solid #95A5A6;border-radius:.75rem;background-color:#FFFFFF;width:504px;margin:0px;padding:5px;text-align:center;overflow:hidden;"><table><tr><td style="width:240px"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a88ac20.a02bb608.5a88ac21.598f146b/_RTLink163858?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fezaki-g%2Fhm-ball-d1-spmtr-3pc%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;"><img src="https://hbb.afl.rakuten.co.jp/hgb/5a88ac20.a02bb608.5a88ac21.598f146b/?me_id=1211973&item_id=10285028&pc=https%3A%2F%2Fimage.rakuten.co.jp%2Fezaki-g%2Fcabinet%2Fhonma%2Fd1-spmn-06.jpg%3F_ex%3D240x240&s=240x240&t=picttext" border="0" style="margin:2px" alt="[商品価格に関しましては、リンクが作成された時点と現時点で情報が変更されている場合がございます。]" title="[商品価格に関しましては、リンクが作成された時点と現時点で情報が変更されている場合がございます。]"></a></td><td style="vertical-align:top;width:248px;display: block;"><p style="font-size:12px;line-height:1.4em;text-align:left;margin:0px;padding:2px 6px;word-wrap:break-word"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a88ac20.a02bb608.5a88ac21.598f146b/_RTLink163858?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fezaki-g%2Fhm-ball-d1-spmtr-3pc%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;">【まとめ買い】 HONMA GOLF 本間ゴルフ 日本正規品 ホンマ D1 SPEEDMONSTER スピードモンスター ゴルフボール 3ダース(36個入) 「 BT2302 」 【当店在庫品】</a><br><span>価格：4,680円（税込、送料別)</span> <span style="color:#BBB">(2026/12/7時点)</span></p><div style="margin:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a88ac20.a02bb608.5a88ac21.598f146b/_RTLink163858?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fezaki-g%2Fhm-ball-d1-spmtr-3pc%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;"><img src="https://static.affiliate.rakuten.co.jp/makelink/rl.svg" style="float:left;max-height:27px;width:auto;margin-top:0"></a><a href="https://hb.afl.rakuten.co.jp/ichiba/5a88ac20.a02bb608.5a88ac21.598f146b/_RTLink163858?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fezaki-g%2Fhm-ball-d1-spmtr-3pc%2F%3Fscid%3Daf_pc_bbtn&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ==" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;"><div style="float:right;width:41%;height:27px;background-color:#bf0000;color:#fff!important;font-size:12px;font-weight:500;line-height:27px;margin-left:1px;padding: 0 12px;border-radius:16px;cursor:pointer;text-align:center;"> 楽天で購入 </div></a></div></td></tr></table></div><br><p style="color:#000000;font-size:12px;line-height:1.4em;margin:5px;word-wrap:break-word"></p></td></tr></table>
   <!-- ▲ ここまで ▲ -->
 </script>
 
 <script type="text/template" id="rakuten-ad-result-template">
   <!-- ▼ 結果・精算画面の下に表示したい楽天アフィリエイトタグをこの下に貼り付けてください ▼ -->
-
   <!-- ▲ ここまで ▲ -->
 </script>
 
 <script>
   const MEDAL_KEYS = ['diamond', 'gold', 'silver', 'bronze', 'iron'];
-
   const ROLE_DEFS = [
     { key: 'diamond', label: '💎ダイヤ', cls: 'active-diamond', group: 'medal' },
     { key: 'gold',    label: '🥇金',     cls: 'active-gold',    group: 'medal' },
@@ -1285,39 +1339,28 @@
     });
   }
 
-  // =========================================================================
-  // ニアピン・ドラコン専用のキャリーオーバー倍率計算（金銀銅等は常に1倍）
-  // =========================================================================
   function getAllHoleMultipliers() {
     const nearMults = new Array(18).fill(1);
     const draconMults = new Array(18).fill(1);
-
     let curNear = 1;
     let curDracon = 1;
-
     const nearSet = new Set(state.config.nearHoles || []);
     const draconSet = new Set(state.config.draconHoles || []);
     const playOrder = getPlayOrderHoles();
-
     for (let step = 0; step < 18; step++) {
       const holeNum = playOrder[step];
       const hIdx = holeNum - 1;
       const isNearHole = nearSet.has(holeNum);
       const isDraconHole = draconSet.has(holeNum);
-
       nearMults[hIdx] = (state.config.carryNear && isNearHole) ? curNear : 1;
       draconMults[hIdx] = (state.config.carryDracon && isDraconHole) ? curDracon : 1;
-
       let gotNear = false;
       let gotDracon = false;
-
       for (let p = 0; p < state.playerCount; p++) {
         const roles = (state.holes[hIdx] && state.holes[hIdx][p]) ? state.holes[hIdx][p].roles : [];
         if (roles.includes('near')) gotNear = true;
         if (roles.includes('dracon')) gotDracon = true;
       }
-
-      // ニアピンキャリー更新（進行順の次のニアピン対象ホールへ）
       if (state.config.carryNear) {
         if (isNearHole) {
           curNear = gotNear ? 1 : curNear + 1;
@@ -1325,8 +1368,6 @@
       } else {
         curNear = 1;
       }
-
-      // ドラコンキャリー更新（進行順の次のドラコン対象ホールへ）
       if (state.config.carryDracon) {
         if (isDraconHole) {
           curDracon = gotDracon ? 1 : curDracon + 1;
@@ -1335,7 +1376,6 @@
         curDracon = 1;
       }
     }
-
     return { nearMults, draconMults };
   }
 
@@ -1343,11 +1383,9 @@
     const m = multObj || getAllHoleMultipliers();
     const data = state.holes[hIdx][pIdx];
     let pts = data.extra || 0;
-
     data.roles.forEach(rKey => {
       const base = Number(state.config[rKey] || 0);
       if (MEDAL_KEYS.includes(rKey)) {
-        // メダル（ダイヤ・金・銀・銅・鉄）はキャリーオーバーなし（常に1倍）
         pts += base;
       } else if (rKey === 'near') {
         pts += base * m.nearMults[hIdx];
@@ -1379,7 +1417,6 @@
       rawPts.push(t);
       grandPts += t;
     }
-
     let validStrokeCount = 0;
     let grandStrokes = 0;
     for (let p = 0; p < n; p++) {
@@ -1389,18 +1426,15 @@
         grandStrokes += s;
       }
     }
-
     const baseList = rawPts.map((pts, p) => {
       const olympicDiffPts = pts * n - grandPts;
       const olympicMoney = olympicDiffPts * state.config.rate;
-
       let strokeMoney = 0;
       const myStroke = Number(state.strokes[p]);
       if (state.config.useStroke && validStrokeCount >= 2 && myStroke > 0) {
         const strokeDiff = grandStrokes - myStroke * validStrokeCount;
         strokeMoney = strokeDiff * state.config.strokeRate;
       }
-
       const rawTotal = olympicMoney + strokeMoney;
       return {
         name: state.players[p],
@@ -1413,13 +1447,11 @@
         isCapped: false
       };
     });
-
     const capLimit = Number(state.config.maxPayAmount);
     if (state.config.useMaxPay && !isNaN(capLimit) && capLimit > 0) {
       let cappedLossTotal = 0;
       let originalWinTotal = 0;
       let anyCapped = false;
-
       baseList.forEach(item => {
         if (item.rawTotalMoney < 0) {
           const loss = -item.rawTotalMoney;
@@ -1436,7 +1468,6 @@
           originalWinTotal += item.rawTotalMoney;
         }
       });
-
       if (anyCapped && originalWinTotal > 0) {
         let distributedWin = 0;
         let maxWinner = null;
@@ -1455,23 +1486,19 @@
         }
       }
     }
-
     return baseList;
   }
 
   function computeSettlementRoutes(balances) {
     const debtors = [];
     const creditors = [];
-
     balances.forEach(b => {
       const amt = Math.round(b.totalMoney);
       if (amt < 0) debtors.push({ name: b.name, amount: -amt });
       else if (amt > 0) creditors.push({ name: b.name, amount: amt });
     });
-
     debtors.sort((a, b) => b.amount - a.amount);
     creditors.sort((a, b) => b.amount - a.amount);
-
     const routes = [];
     let i = 0, j = 0;
     while (i < debtors.length && j < creditors.length) {
@@ -1491,9 +1518,6 @@
     return routes;
   }
 
-  // =========================================================================
-  // メイン画面（トップ）への復帰・再開処理
-  // =========================================================================
   function returnToHome() {
     state.started = false;
     state.hasSavedSession = true;
@@ -1508,14 +1532,10 @@
     showRoundScreen();
   }
 
-  // =========================================================================
-  // 初期設定画面の操作
-  // =========================================================================
   function selectAppMode(mode) {
     state.mode = mode;
     document.getElementById('modeCardHole').classList.toggle('active', mode === 'hole');
     document.getElementById('modeCardQuick').classList.toggle('active', mode === 'quick');
-
     const isQuick = mode === 'quick';
     document.getElementById('setupStartCourseGroup').classList.toggle('hidden', isQuick);
     document.getElementById('setupDetailBtn').classList.toggle('hidden', isQuick);
@@ -1580,12 +1600,10 @@
     }
     const rateVal = parseInt(document.getElementById('setupRateInput').value, 10);
     const strokeRateVal = parseInt(document.getElementById('setupStrokeRateInput').value, 10);
-
     state.players = names;
     state.config.rate = isNaN(rateVal) || rateVal < 1 ? 1 : rateVal;
     state.config.useStroke = document.getElementById('setupStrokeCheck').checked;
     state.config.strokeRate = isNaN(strokeRateVal) || strokeRateVal < 1 ? 1 : strokeRateVal;
-
     state.strokes = new Array(state.playerCount).fill(null);
     state.quickPts = new Array(state.playerCount).fill(0);
     state.currentStep = 0;
@@ -1596,15 +1614,11 @@
     showRoundScreen();
   }
 
-  // =========================================================================
-  // 支払い上限金額（キャップ）の操作
-  // =========================================================================
   function syncMaxPayUI() {
     const chk = document.getElementById('useMaxPayCheck');
     const inpWrap = document.getElementById('maxPayInputWrap');
     const note = document.getElementById('maxPayNote');
     const inp = document.getElementById('maxPayAmountInput');
-
     chk.checked = !!state.config.useMaxPay;
     inp.value = state.config.maxPayAmount || 5000;
     inpWrap.classList.toggle('hidden', !state.config.useMaxPay);
@@ -1627,9 +1641,6 @@
     if (state.mode === 'hole') renderFullTable();
   }
 
-  // =========================================================================
-  // 設定モーダル＆18ホール対象チップ描画
-  // =========================================================================
   function setModalStartCourse(course) {
     tempStartCourse = course;
     document.getElementById('cfgBtnOut').classList.toggle('active', course === 'out');
@@ -1641,13 +1652,11 @@
       { type: 'near', outId: 'nearHoleGridOut', inId: 'nearHoleGridIn', list: tempNearHoles, cls: 'active-near' },
       { type: 'dracon', outId: 'draconHoleGridOut', inId: 'draconHoleGridIn', list: tempDraconHoles, cls: 'active-dracon' }
     ];
-
     configs.forEach(c => {
       const outEl = document.getElementById(c.outId);
       const inEl = document.getElementById(c.inId);
       outEl.innerHTML = '';
       inEl.innerHTML = '';
-
       for (let h = 1; h <= 18; h++) {
         const chip = document.createElement('div');
         chip.className = `h-chip ${c.list.includes(h) ? c.cls : ''}`;
@@ -1678,9 +1687,7 @@
     const isQuick = state.mode === 'quick';
     document.getElementById('medalSettingsArea').classList.toggle('hidden', isQuick);
     document.getElementById('quickRateOnlyArea').classList.toggle('hidden', !isQuick);
-
     setModalStartCourse(state.startCourse || 'out');
-
     document.getElementById('cfg_diamond').value = state.config.diamond;
     document.getElementById('cfg_gold').value = state.config.gold;
     document.getElementById('cfg_silver').value = state.config.silver;
@@ -1688,21 +1695,16 @@
     document.getElementById('cfg_iron').value = state.config.iron;
     document.getElementById('cfg_near').value = state.config.near;
     document.getElementById('cfg_dracon').value = state.config.dracon;
-
     const currentRate = state.started ? state.config.rate : (parseInt(document.getElementById('setupRateInput').value, 10) || state.config.rate);
     document.getElementById('cfg_rate').value = currentRate;
     document.getElementById('cfg_rate_quick').value = currentRate;
-
     document.getElementById('cfg_carryNear').checked = !!state.config.carryNear;
     document.getElementById('cfg_carryDracon').checked = !!state.config.carryDracon;
-
     tempNearHoles = [...(state.config.nearHoles || [])];
     tempDraconHoles = [...(state.config.draconHoles || [])];
     renderHoleTargetChips();
-
     document.getElementById('cfg_useStroke').checked = state.started ? state.config.useStroke : document.getElementById('setupStrokeCheck').checked;
     document.getElementById('cfg_strokeRate').value = state.started ? state.config.strokeRate : (parseInt(document.getElementById('setupStrokeRateInput').value, 10) || state.config.strokeRate);
-
     toggleStrokeRateBox();
     document.getElementById('settingsModal').classList.remove('hidden');
   }
@@ -1719,12 +1721,10 @@
   function saveSettingsModal() {
     const isQuick = state.mode === 'quick';
     const prevHoleNum = getPlayOrderHoles()[state.currentStep];
-
     state.startCourse = tempStartCourse;
     const newOrder = getPlayOrderHoles();
     const newStepIdx = newOrder.indexOf(prevHoleNum);
     state.currentStep = newStepIdx >= 0 ? newStepIdx : 0;
-
     state.config.diamond = parseInt(document.getElementById('cfg_diamond').value, 10) || 0;
     state.config.gold = parseInt(document.getElementById('cfg_gold').value, 10) || 0;
     state.config.silver = parseInt(document.getElementById('cfg_silver').value, 10) || 0;
@@ -1732,26 +1732,21 @@
     state.config.iron = parseInt(document.getElementById('cfg_iron').value, 10) || 0;
     state.config.near = parseInt(document.getElementById('cfg_near').value, 10) || 0;
     state.config.dracon = parseInt(document.getElementById('cfg_dracon').value, 10) || 0;
-
     const rVal = isQuick
       ? parseInt(document.getElementById('cfg_rate_quick').value, 10)
       : parseInt(document.getElementById('cfg_rate').value, 10);
     state.config.rate = Math.max(1, rVal || 1);
-
     state.config.carryNear = document.getElementById('cfg_carryNear').checked;
     state.config.carryDracon = document.getElementById('cfg_carryDracon').checked;
     state.config.nearHoles = [...tempNearHoles];
     state.config.draconHoles = [...tempDraconHoles];
-
     state.config.useStroke = document.getElementById('cfg_useStroke').checked;
     state.config.strokeRate = Math.max(1, parseInt(document.getElementById('cfg_strokeRate').value, 10) || 1);
-
     setStartCourse(state.startCourse);
     document.getElementById('setupRateInput').value = state.config.rate;
     document.getElementById('setupStrokeCheck').checked = state.config.useStroke;
     document.getElementById('setupStrokeRateInput').value = state.config.strokeRate;
     toggleSetupStrokeRate();
-
     saveState();
     closeSettingsModal();
     if (state.started) {
@@ -1774,20 +1769,15 @@
     }
   }
 
-  // =========================================================================
-  // 画面表示・入力更新
-  // =========================================================================
   function showSetupScreen() {
     document.getElementById('setupScreen').classList.remove('hidden');
     document.getElementById('roundScreen').classList.add('hidden');
     document.getElementById('btnToggleResult').classList.add('hidden');
     document.getElementById('btnBackHome').classList.add('hidden');
-
     const adSetup = document.getElementById('ad-slot-setup');
     if (adSetup && adSetup.innerHTML.trim() !== '') {
       adSetup.classList.remove('hidden');
     }
-
     const resumeBanner = document.getElementById('resumeBanner');
     if (state.hasSavedSession) {
       resumeBanner.classList.remove('hidden');
@@ -1798,7 +1788,6 @@
     } else {
       resumeBanner.classList.add('hidden');
     }
-
     selectAppMode(state.mode);
     setStartCourse(state.startCourse || 'out');
     setPlayerCount(state.playerCount);
@@ -1815,7 +1804,6 @@
     document.getElementById('btnBackHome').classList.remove('hidden');
     document.getElementById('dispRate').textContent = state.config.rate;
     syncMaxPayUI();
-
     if (state.mode === 'quick') {
       document.getElementById('btnToggleResult').classList.add('hidden');
       document.getElementById('holeInputCard').classList.add('hidden');
@@ -1892,7 +1880,6 @@
     const resCard = document.getElementById('resultViewCard');
     const btn = document.getElementById('btnToggleResult');
     const showRes = forceShow !== null ? forceShow : resCard.classList.contains('hidden');
-
     if (showRes) {
       inputCard.classList.add('hidden');
       resCard.classList.remove('hidden');
@@ -1923,14 +1910,10 @@
     renderSettlementAndSummary();
   }
 
-  // =========================================================================
-  // 描画処理
-  // =========================================================================
   function renderLeaderboard() {
     const board = document.getElementById('leaderboard');
     const balances = calculateAllBalances();
     const maxMoney = Math.max(...balances.map(b => b.totalMoney));
-
     const statusTags = [];
     if (state.mode === 'hole') {
       statusTags.push(state.startCourse === 'in' ? 'IN発' : 'OUT発');
@@ -1941,7 +1924,6 @@
     }
     if (state.config.useMaxPay) statusTags.push(`🛡️上限:${Number(state.config.maxPayAmount).toLocaleString()}`);
     document.getElementById('carryStatusHeader').textContent = statusTags.join(' ');
-
     board.innerHTML = '';
     balances.forEach(b => {
       const isTop = b.totalMoney === maxMoney && maxMoney > 0;
@@ -1949,7 +1931,6 @@
       const cls = b.totalMoney > 0 ? 'plus' : (b.totalMoney < 0 ? 'minus' : 'zero');
       const scoreTag = b.stroke ? `${b.stroke}打 / ` : '';
       const capBadge = b.isCapped ? '<span class="cap-tag">上限</span>' : '';
-
       const box = document.createElement('div');
       box.className = `score-box ${isTop ? 'top-rank' : ''}`;
       box.innerHTML = `
@@ -1969,24 +1950,19 @@
     const holeNum = playOrder[state.currentStep];
     const hIdx = holeNum - 1;
     const multObj = getAllHoleMultipliers();
-
     const nMult = multObj.nearMults[hIdx];
     const dMult = multObj.draconMults[hIdx];
-
     const isNearTarget = (state.config.nearHoles || []).includes(holeNum);
     const isDraconTarget = (state.config.draconHoles || []).includes(holeNum);
-
     document.getElementById('currHoleNum').textContent = holeNum;
     const courseLabel = state.startCourse === 'in' ? 'INスタート' : 'OUTスタート';
     document.getElementById('holeSubOrder').textContent = `${courseLabel}（${state.currentStep + 1} / 18ホール目）`;
-
     if (state.currentStep === 17) {
       document.getElementById('btnNextHole').textContent = '📊 最終結果・精算へ ▶';
     } else {
       const nextHoleNum = playOrder[state.currentStep + 1];
       document.getElementById('btnNextHole').textContent = `次のホールへ（${nextHoleNum}H） ▶`;
     }
-
     const strip = document.getElementById('holeBadgeStrip');
     let badgesHtml = '';
     if (isNearTarget) badgesHtml += `<span class="hole-tag-badge tag-near">🎯ニアピン対象</span>`;
@@ -1994,23 +1970,19 @@
     if (nMult > 1) badgesHtml += `<span class="hole-tag-badge tag-carry">🔥ニアピン ${nMult}倍</span>`;
     if (dMult > 1) badgesHtml += `<span class="hole-tag-badge tag-carry">🔥ドラコン ${dMult}倍</span>`;
     strip.innerHTML = badgesHtml;
-
     const list = document.getElementById('playerHoleList');
     list.innerHTML = '';
-
     for (let p = 0; p < state.playerCount; p++) {
       const pData = state.holes[hIdx][p];
       const pts = getHolePlayerPoints(hIdx, p, multObj);
       const ptsStr = pts > 0 ? `+${pts} 点` : `${pts} 点`;
       const ptsCol = pts > 0 ? '#15803d' : (pts < 0 ? '#dc2626' : '#475569');
-
       const card = document.createElement('div');
       card.className = 'player-hole-card';
-
       let medalHtml = '';
       ROLE_DEFS.filter(r => r.group === 'medal').forEach(r => {
         const isActive = pData.roles.includes(r.key);
-        const val = Number(state.config[r.key] || 0); // メダルは常に1倍固定
+        const val = Number(state.config[r.key] || 0);
         medalHtml += `
           <button class="m-btn ${isActive ? r.cls : ''}" onclick="toggleRole(${p}, '${r.key}')">
             <div>${r.label}</div>
@@ -2018,15 +1990,12 @@
           </button>
         `;
       });
-
       const nearActive = pData.roles.includes('near');
       const nearVal = Number(state.config.near || 0) * nMult;
       const nearDim = (!isNearTarget && !nearActive) ? 'dimmed' : '';
-
       const draconActive = pData.roles.includes('dracon');
       const draconVal = Number(state.config.dracon || 0) * dMult;
       const draconDim = (!isDraconTarget && !draconActive) ? 'dimmed' : '';
-
       card.innerHTML = `
         <div class="ph-header">
           <div class="ph-name">${state.players[p]}</div>
@@ -2055,13 +2024,11 @@
   function renderResultSection() {
     const container = document.getElementById('quickOrStrokeList');
     container.innerHTML = '';
-
     for (let p = 0; p < state.playerCount; p++) {
       const strokeVal = state.strokes[p] !== null ? state.strokes[p] : '';
       const ptsVal = getTotalPlayerPoints(p);
       const row = document.createElement('div');
       row.className = 'quick-row';
-
       if (state.mode === 'quick') {
         row.innerHTML = `
           <div class="quick-name">${state.players[p]}</div>
@@ -2089,7 +2056,6 @@
       }
       container.appendChild(row);
     }
-
     renderSettlementAndSummary();
     if (state.mode === 'hole') renderFullTable();
   }
@@ -2098,7 +2064,6 @@
     const balances = calculateAllBalances();
     const summaryEl = document.getElementById('settlementSummary');
     const routesEl = document.getElementById('settlementRoutes');
-
     let sumHtml = '<div style="display:flex; flex-direction:column; gap:6px; margin-bottom:10px;">';
     balances.forEach(b => {
       const scoreText = b.stroke ? `${b.stroke} の ` : '';
@@ -2107,7 +2072,6 @@
       const capInfo = b.isCapped
         ? `<span class="cap-tag">上限適用(元:${b.rawTotalMoney.toLocaleString()})</span>`
         : '';
-
       sumHtml += `
         <div style="display:flex; justify-content:space-between; align-items:center; background:#f8fafc; border:1px solid #e2e8f0; padding:8px 11px; border-radius:9px; font-size:13.5px; gap:6px;">
           <span><strong>${b.name}</strong>：${scoreText}<strong style="color:#b45309;">${b.rawPts}点</strong>${capInfo}</span>
@@ -2117,7 +2081,6 @@
     });
     sumHtml += '</div>';
     summaryEl.innerHTML = sumHtml;
-
     const routes = computeSettlementRoutes(balances);
     if (routes.length === 0) {
       routesEl.innerHTML = '<div style="text-align:center; color:var(--text-sub); font-size:13px; padding:10px;">現在、貸し借りの差額はありません（全員プラマイゼロ）</div>';
@@ -2136,13 +2099,11 @@
     const multObj = getAllHoleMultipliers();
     const playOrder = getPlayOrderHoles();
     const currentHoleNum = playOrder[state.currentStep];
-
     let html = '<thead><tr><th>H</th>';
     for (let p = 0; p < state.playerCount; p++) {
       html += `<th>${state.players[p]}</th>`;
     }
     html += '</tr></thead><tbody>';
-
     for (let step = 0; step < 18; step++) {
       const holeNum = playOrder[step];
       const h = holeNum - 1;
@@ -2151,7 +2112,6 @@
       if (multObj.nearMults[h] > 1) tags.push(`🎯×${multObj.nearMults[h]}`);
       if (multObj.draconMults[h] > 1) tags.push(`🚀×${multObj.draconMults[h]}`);
       const mLabel = tags.length > 0 ? `<div style="color:#dc2626; font-size:9.5px; line-height:1.1;">${tags.join(' ')}</div>` : '';
-
       html += `<tr class="${isCurr ? 'current-row' : ''}" onclick="jumpToHole(${holeNum})" style="cursor:pointer;">`;
       html += `<td><strong>${holeNum}</strong>${mLabel}</td>`;
       for (let p = 0; p < state.playerCount; p++) {
@@ -2160,20 +2120,17 @@
       }
       html += '</tr>';
     }
-
     const balances = calculateAllBalances();
     html += '<tr style="background:#f1f5f9; font-weight:bold;"><td>スコア</td>';
     balances.forEach(b => {
       html += `<td>${b.stroke ? b.stroke : '-'}</td>`;
     });
     html += '</tr>';
-
     html += '<tr style="background:#fef9c3; font-weight:bold;"><td>合計点</td>';
     balances.forEach(b => {
       html += `<td style="color:#854d0e;">${b.rawPts}点</td>`;
     });
     html += '</tr>';
-
     html += '<tr style="background:#dcfce7; font-weight:800;"><td>最終収支</td>';
     balances.forEach(b => {
       const sign = b.totalMoney > 0 ? '+' : '';
@@ -2181,7 +2138,6 @@
       html += `<td style="color:${col}">${sign}${b.totalMoney.toLocaleString()}</td>`;
     });
     html += '</tr></tbody>';
-
     table.innerHTML = html;
   }
 
@@ -2200,18 +2156,18 @@
   } else {
     showSetupScreen();
   }
-    // 画面の余白をタップして指を離したときに確実にキーボードを閉じる
-    ['touchend', 'click'].forEach(function(evt) {
-      document.addEventListener(evt, function(e) {
-        const active = document.activeElement;
-        if (!active || active.tagName !== 'INPUT') return;
 
-        // 別の入力欄やボタンをタップしたとき以外はキーボードを閉じる
-        if (e.target.closest('input, button, a')) return;
-
-        active.blur();
-      });
+  ['touchend', 'click'].forEach(function(evt) {
+    document.addEventListener(evt, function(e) {
+      const active = document.activeElement;
+      if (!active || active.tagName !== 'INPUT') return;
+      if (e.target.closest('input, button, a')) return;
+      active.blur();
     });
+  });
 </script>
 </body>
 </html>
+```[cite: 1]
+
+<FollowUp label="Want to add another product to the result screen too?" query="結果・精算画面用の楽天アフィリエイトタグも追加して調整してください。"/>
